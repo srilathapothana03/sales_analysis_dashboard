@@ -80,5 +80,4 @@ srilatha-sales-analysis-powerbi/
 ├── PowerBI/
 │   └── Srilatha_Sales_Analysis_Report.pbix
 │
-└── Screenshots/
-    └── dashboard.png
+└── dashboard.png
